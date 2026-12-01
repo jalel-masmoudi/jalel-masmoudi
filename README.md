@@ -51,9 +51,6 @@ ML/AI and full-stack engineer in Sfax, Tunisia.
   <img src="https://raw.githubusercontent.com/jalel-masmoudi/jalel-masmoudi/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jalel-masmoudi/jalel-masmoudi/output/profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:134e4a&height=120&section=footer" alt="" width="100%" />
